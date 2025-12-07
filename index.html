@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chinnu Editz - Photo Editing</title>
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background: #0c0c0c; color: white; text-align: center; }
+
+        /* HEADER */
+        header {
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #8e2de2, #4a00e0);
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+            animation: fadeIn 1.2s ease;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .title { font-size: 3.2rem; font-weight: 700; text-shadow: 0 0 20px #fff; }
+        .subtitle { font-size: 1.3rem; margin-top: 10px; opacity: 0.9; }
+
+        .profile {
+            width: 170px; height: 170px; border-radius: 50%;
+            border: 5px solid white; margin: 15px 0;
+            box-shadow: 0 0 20px rgba(255,255,255,0.4);
+            animation: zoomIn 1s ease;
+        }
+
+        /* SECTION TITLE */
+        .section-title {
+            font-size: 2.2rem;
+            margin-top: 50px;
+            margin-bottom: 20px;
+            text-shadow: 0 0 12px #00eaff;
+        }
+
+        /* SERVICES */
+        .services {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+        .service-box {
+            width: 260px;
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(255,255,255,0.1);
+            transition: 0.3s;
+        }
+        .service-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 25px #00eaff;
+        }
+        .service-box h3 { margin-bottom: 10px; font-size: 1.4rem; color: #00eaff; }
+
+        .service-box img {
+            width: 100%;
+            border-radius: 12px;
+            margin-bottom: 12px;
+        }
+
+        /* PRICING */
+        .pricing {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+        .price-card {
+            width: 260px;
+            background: #111;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 0 15px rgba(255,255,255,0.1);
+            transition: 0.3s;
+        }
+        .price-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px #8e2de2;
+        }
+        .price-card h3 { font-size: 1.5rem; margin-bottom: 10px; color: #a970ff; }
+        .price { font-size: 2rem; margin: 10px 0; color: #fff; text-shadow: 0 0 10px #8e2de2; }
+
+        /* ABOUT */
+        .about {
+            width: 90%;
+            max-width: 700px;
+            margin: auto;
+            margin-top: 40px;
+            background: #121212;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(255,255,255,0.07);
+        }
+
+        .about p { font-size: 1.1rem; opacity: 0.9; line-height: 1.6; }
+
+        /* TESTIMONIALS */
+        .testimonials {
+            width: 90%;
+            max-width: 700px;
+            margin: auto;
+            margin-top: 40px;
+            overflow: hidden;
+            border-radius: 20px;
+            background: #1a1a1a;
+            padding: 20px;
+            box-shadow: 0 0 15px rgba(255,255,255,0.1);
+        }
+
+        .slide {
+            animation: slide 15s infinite;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            padding: 15px;
+        }
+
+        @keyframes slide {
+            0% { transform: translateY(0); }
+            33% { transform: translateY(-100%); }
+            66% { transform: translateY(-200%); }
+            100% { transform: translateY(0); }
+        }
+
+        /* FOOTER */
+        footer {
+            margin-top: 50px;
+            padding: 20px;
+            background: #0d0d0d;
+            border-top: 2px solid #444;
+        }
+
+        footer a { color: #00eaff; text-decoration: none; font-size: 1.1rem; }
+
+        /* WHATSAPP FLOAT */
+        .whatsapp {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: #25D366;
+            padding: 15px 18px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            color: white;
+            text-decoration: none;
+            box-shadow: 0 0 20px rgba(0,255,100,0.7);
+        }
+
+        .whatsapp:hover { transform: scale(1.12); }
+
+        /* ANIMATIONS */
+        @keyframes fadeIn { 0%{opacity:0;transform:translateY(-20px);}100%{opacity:1;transform:translateY(0);} }
+        @keyframes zoomIn { 0%{transform:scale(0.6);opacity:0;}100%{transform:scale(1);opacity:1;} }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <img src=https://i.postimg.cc/MHLXSZBG/Whats-App-Image-2025-12-07-at-6-37-26-PM.jpg class="profile">
+        <h1 class="title">Chinnu Editz</h1>
+        <p class="subtitle">Premium Photo Editing | Posters | Logo Design | AI Art</p>
+    </header>
+
+    <!-- SERVICES -->
+    <h2 class="section-title">Services</h2>
+    <div class="services">
+
+        <div class="service-box">
+            <img src=https://i.postimg.cc/sxL1rfWd/hp.jpg alt="Basic Edit">
+            <h3>Basic Edit</h3>
+            <p>Color correction | Smooth skin | Light retouch</p>
+        </div>
+
+        <div class="service-box">
+            <img src=https://i.postimg.cc/PJ7Njfw2/b.jpg alt="Premium Poster">
+            <h3>Birthday Edit</h3>
+            <p>Cinematic glow | Background change | HD poster</p>
+        </div>
+
+        <div class="service-box">
+            <img src=https://i.postimg.cc/1Xd4QRFP/t.jpg alt="AI Art">
+            <h3> Stylish Edit</h3>
+            <p>HD Generated Gantasy & Portraits</p>
+        </div>
+         <div class="service-box">
+            <img src=https://i.postimg.cc/zvQ3rDhm/m.jpg width="100" height="270" alt="AI Art">
+            <h3>Marriage/Functions</h3>
+            <p>New Trending Fantasy & Stylish Portraits</p>
+        </div>
+        <div class="service-box">
+            <img src=https://i.postimg.cc/fyPkNWdQ/cra.jpg alt="AI Art">
+            <h3> Crazy Edit</h3>
+            <p> Modern/Crazy Portraits</p>
+        </div>
+        <div class="service-box">
+            <img src=https://i.postimg.cc/2yt3DjWj/trend.jpg alt="AI Art">
+            <h3> New Trending </h3>
+            <p>Generated Fantasy & Cartoon portraits</p>
+        </div>
+
+    </div>
+
+    <!-- PRICING -->
+    <h2 class="section-title">Pricing</h2>
+    <div class="pricing">
+        <div class="price-card">
+            <h3>Basic Edit</h3>
+            <p class="price">₹49</p>
+            <p>Simple color correction & background fix.</p>
+        </div>
+
+        <div class="price-card">
+            <h3>Premium Poster</h3>
+            <p class="price">₹99</p>
+            <p>Advanced glow, effects & cinematic look.</p>
+        </div>
+
+        <div class="price-card">
+            <h3>Trending Art</h3>
+            <p class="price">₹149 - ₹200</p>
+            <p>AI transformations, fantasy edits & portraits.</p>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+        <p>Hey! I am <b>Santosh-(Chinnu_Editz)</b>, a passionate photo editor with 3+ years experience in creating posters, 
+        logos, birthday edits, cinematic portraits, and High-quality retouching.  
+        My goal is to turn your normal photos into stunning artwork! 💜✨</p>
+    </div>
+
+    <!-- TESTIMONIALS -->
+    <h2 class="section-title">What People Say</h2>
+    <div class="testimonials">
+        <div class="slide">
+            <p>🔥 “Super editing Annayya! Poster chala bagundi.” – Rahul</p>
+            <p>💙 “Logo quality next level! Loved it.” – Keerthi</p>
+            <p>✨ “Bro your edits are amazing, keep going!” – Manoj</p>
+            <p>🔥 “Super editings bro ! chala bagunnai.” – Raju</p>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Follow on Instagram: 
+            <a href="https://www.instagram.com/chinnu_editz__999?igsh=N3ZkYTZwNTFhM2ln" 
+            target="_blank">@chinnu_editz__999</a>
+
+            <p>Contact - <a>919493086253</a> click chat logo</p>
+        </p>
+        <h6>Made by Sanjeev Kumar💙</h6>
+    
+    </footer>
+
+    <!-- WHATSAPP FLOAT -->
+    <a href="https://wa.me/919493086253" target="_blank" class="whatsapp">💬 Chat</a>
+
+</body>
+</html>
